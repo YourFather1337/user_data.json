@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "personal_info": {
+        "first_name": "Иван",
+        "last_name": "Петров",
+        "age": 28,
+        "email": "ivan.petrov@mail.ru",
+        "phone": "+7 (912) 345-67-89"
+      },
+      "work": {
+        "company": "Яндекс",
+        "position": "Senior Python Developer",
+        "department": "Backend Development",
+        "salary": 350000,
+        "experience_years": 6
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Тверская ул.",
+        "building": "15",
+        "apartment": "42",
+        "postal_code": "125009"
+      },
+      "skills": ["Python", "Django", "PostgreSQL", "Docker", "Redis"],
+      "projects": [
+        {"name": "Маркетплейс", "status": "completed", "duration_months": 8},
+        {"name": "Аналитическая платформа", "status": "in_progress", "duration_months": 4}
+      ],
+      "hired_date": "2018-03-15",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "personal_info": {
+        "first_name": "Мария",
+        "last_name": "Сидорова",
+        "age": 25,
+        "email": "maria.sidorova@gmail.com",
+        "phone": "+7 (923) 456-78-90"
+      },
+      "work": {
+        "company": "Сбер",
+        "position": "Data Scientist",
+        "department": "AI Research",
+        "salary": 280000,
+        "experience_years": 3
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Арбат",
+        "building": "25",
+        "apartment": "17",
+        "postal_code": "119002"
+      },
+      "skills": ["Python", "Machine Learning", "SQL", "TensorFlow", "Pandas"],
+      "projects": [
+        {"name": "Кредитный скоринг", "status": "completed", "duration_months": 6},
+        {"name": "Фрод-детекция", "status": "completed", "duration_months": 5},
+        {"name": "Персональные рекомендации", "status": "in_progress", "duration_months": 3}
+      ],
+      "hired_date": "2020-07-01",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "personal_info": {
+        "first_name": "Алексей",
+        "last_name": "Козлов",
+        "age": 32,
+        "email": "alex.kozlov@yandex.ru",
+        "phone": "+7 (934) 567-89-01"
+      },
+      "work": {
+        "company": "Ozon",
+        "position": "DevOps Engineer",
+        "department": "Infrastructure",
+        "salary": 320000,
+        "experience_years": 8
+      },
+      "address": {
+        "city": "Санкт-Петербург",
+        "street": "Невский пр.",
+        "building": "50",
+        "apartment": "23",
+        "postal_code": "191025"
+      },
+      "skills": ["Kubernetes", "Docker", "AWS", "Terraform", "Linux", "CI/CD"],
+      "projects": [
+        {"name": "Миграция в Kubernetes", "status": "completed", "duration_months": 10},
+        {"name": "Система мониторинга", "status": "in_progress", "duration_months": 6}
+      ],
+      "hired_date": "2019-11-20",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "personal_info": {
+        "first_name": "Екатерина",
+        "last_name": "Иванова",
+        "age": 29,
+        "email": "kat.ivanova@mail.ru",
+        "phone": "+7 (945) 678-90-12"
+      },
+      "work": {
+        "company": "VK",
+        "position": "Frontend Developer",
+        "department": "Web Development",
+        "salary": 240000,
+        "experience_years": 5
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Ленинский пр.",
+        "building": "75",
+        "apartment": "8",
+        "postal_code": "119334"
+      },
+      "skills": ["JavaScript", "React", "TypeScript", "Vue.js", "CSS"],
+      "projects": [
+        {"name": "Личный кабинет", "status": "completed", "duration_months": 7},
+        {"name": "Мобильное приложение", "status": "in_progress", "duration_months": 5}
+      ],
+      "hired_date": "2018-09-10",
+      "is_active": false
+    },
+    {
+      "id": 5,
+      "personal_info": {
+        "first_name": "Дмитрий",
+        "last_name": "Смирнов",
+        "age": 35,
+        "email": "dmitry.smirnov@gmail.com",
+        "phone": "+7 (956) 789-01-23"
+      },
+      "work": {
+        "company": "Тинькофф",
+        "position": "Team Lead",
+        "department": "Mobile Development",
+        "salary": 400000,
+        "experience_years": 10
+      },
+      "address": {
+        "city": "Москва",
+        "street": "Пресненская наб.",
+        "building": "12",
+        "apartment": "45",
+        "postal_code": "123317"
+      },
+      "skills": ["Java", "Kotlin", "Android", "Swift", "Team Management"],
+      "projects": [
+        {"name": "Тинькофф Банк", "status": "completed", "duration_months": 12},
+        {"name": "Тинькофф Инвестиции", "status": "completed", "duration_months": 8},
+        {"name": "Тинькофф Путешествия", "status": "in_progress", "duration_months": 4}
+      ],
+      "hired_date": "2017-05-15",
+      "is_active": true
+    }
+  ],
+  "metadata": {
+    "total_users": 5,
+    "last_updated": "2024-01-15",
+    "version": "1.2"
+  }
+}
